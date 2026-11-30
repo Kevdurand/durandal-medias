@@ -38,7 +38,7 @@ body{width:1080px;height:${H}px;background:#000;font-family:'Exo 2';color:#fff;o
   repeating-linear-gradient(135deg, rgba(255,255,255,.05) 0 1px, transparent 1px 9px), #000}
 .beam{position:absolute;left:-120px;top:${H===1920?1050:770}px;width:1400px;height:3px;transform:rotate(-17deg);
  background:linear-gradient(90deg,transparent,rgba(255,138,138,.0) 10%,rgba(200,20,20,.9) 55%,transparent);filter:blur(1px);box-shadow:0 0 24px rgba(200,20,20,.6)}
-.wrap{position:relative;padding:${H===1920?270:58}px 92px 0}
+.wrap{position:relative;padding:${d.padTop ?? (H===1920?270:58)}px 92px 0}
 .sur{text-align:center;font-weight:600;letter-spacing:.32em;font-size:26px;color:#e8e8e8}
 .sur:after{content:'';display:block;width:110px;height:3px;background:#C81414;margin:18px auto 0}
 h1{font-family:Anton;font-weight:400;text-align:center;font-size:118px;line-height:1.13;margin-top:34px;letter-spacing:.005em}
@@ -48,9 +48,10 @@ h1 .r{display:block;position:relative;color:transparent;
  -webkit-text-stroke:2px #000;filter:drop-shadow(4px 6px 0 #3a0000) drop-shadow(0 0 28px rgba(200,20,20,.45))}
 .sous{text-align:center;font-size:31px;color:#cfcfcf;margin-top:16px;font-weight:500}
 .list{margin-top:40px;display:flex;flex-direction:column;gap:14px}
-.row{display:grid;grid-template-columns:1fr 170px 1fr 120px;align-items:center;height:${d.resultats.length > 6 ? 62 : 76}px;
+.row{display:grid;grid-template-columns:1fr 170px 1fr 120px;align-items:center;height:${d.resultats.length > 6 ? 62 : (d.resultats.length <= 3 ? 112 : 76)}px;
  padding:0 26px;border-radius:8px;background:linear-gradient(180deg,#000,#101010);border:1px solid rgba(255,255,255,.07)}
 .row:first-child{background:linear-gradient(180deg,rgba(200,20,20,.16),rgba(16,16,16,.9));border-color:rgba(200,20,20,.3)}
+.big .team{font-size:46px!important}.big .map{font-size:30px!important;color:#fff!important}.big{gap:22px!important}
 .team{font-family:Anton;font-size:34px;letter-spacing:.01em;white-space:nowrap}
 .win{color:#fff;display:flex;align-items:center;gap:14px}
 .lose{color:#7d7d7d;text-align:right}
@@ -72,7 +73,7 @@ h1 .r{display:block;position:relative;color:transparent;
  <div class="sur">${esc(d.sur)}</div>
  <h1><span class="w">${esc(d.titre[0])}</span><span class="r">${esc(d.titre[1])}</span></h1>
  <div class="sous">${esc(d.sous)}</div>
- <div class="list">${rows}</div>
+ <div class="list${d.resultats.length <= 3 ? ' big' : ''}">${rows}</div>
  ${d.note ? `<div class="note">${d.note}</div>` : ''}
 </div>
 <div class="foot"><div class="cta">${esc(d.cta || 'Tous les résultats en direct sur Strikzy')}</div>
