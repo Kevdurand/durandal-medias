@@ -1,0 +1,54 @@
+{
+ "sur": "CS2 · MAJOR DE SINGAPOUR · STAGE 2",
+ "titre": [
+  "LIQUID",
+  "ÉLIMINÉ"
+ ],
+ "sous": "4e tour : NIP renverse NAVI, trois équipes rentrent.",
+ "resultats": [
+  {
+   "g": "MIBR",
+   "p": "LIQUID",
+   "sg": 2,
+   "sp": 0,
+   "carte": "BO3"
+  },
+  {
+   "g": "NIP",
+   "p": "NAVI",
+   "sg": 2,
+   "sp": 1,
+   "carte": "BO3"
+  },
+  {
+   "g": "ASTRALIS",
+   "p": "THE MONGOLZ",
+   "sg": 2,
+   "sp": 1,
+   "carte": "BO3"
+  },
+  {
+   "g": "THE ONE",
+   "p": "NEMIGA",
+   "sg": 2,
+   "sp": 1,
+   "carte": "BO3"
+  },
+  {
+   "g": "FLYQUEST",
+   "p": "ETERNAL FIRE",
+   "sg": 2,
+   "sp": 1,
+   "carte": "BO3"
+  },
+  {
+   "g": "100 THIEVES",
+   "p": "PARIVISION",
+   "sg": 2,
+   "sp": 0,
+   "carte": "BO3"
+  }
+ ],
+ "note": "Au Stage 3 : G2, FUT, Astralis, The One et NIP.<br><b>Liquid, Eternal Fire et PARIVISION sont éliminés.</b>",
+ "format": "story"
+}
