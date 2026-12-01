@@ -1,0 +1,34 @@
+{
+ "sur": "CS2 · MAJOR DE SINGAPOUR · STAGE 2",
+ "titre": [
+  "NAVI",
+  "SURVIT"
+ ],
+ "sous": "Dernier billet du Stage 3 arraché face à The MongolZ.",
+ "resultats": [
+  {
+   "g": "NEMIGA",
+   "p": "MIBR",
+   "sg": 2,
+   "sp": 0,
+   "carte": "BO3"
+  },
+  {
+   "g": "100 THIEVES",
+   "p": "FLYQUEST",
+   "sg": 2,
+   "sp": 1,
+   "carte": "BO3"
+  },
+  {
+   "g": "NAVI",
+   "p": "THE MONGOLZ",
+   "sg": 2,
+   "sp": 1,
+   "carte": "BO3"
+  }
+ ],
+ "note": "Au Stage 3 : G2, FUT, Astralis, The One, NIP, Nemiga, 100 Thieves et NAVI.<br><b>Demain, Vitality, MOUZ, Spirit et Falcons entrent en scène.</b>",
+ "format": "story",
+ "padTop": 330
+}
