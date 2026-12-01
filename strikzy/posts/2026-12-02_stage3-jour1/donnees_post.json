@@ -1,0 +1,53 @@
+{
+ "sur": "CS2 · MAJOR DE SINGAPOUR · STAGE 3",
+ "titre": [
+  "VITALITY–G2",
+  "À 10 H"
+ ],
+ "sous": "Les 8 invités entrent : 8 Bo3 ce mercredi.",
+ "resultats": [
+  {
+   "g": "VITALITY",
+   "p": "G2",
+   "carte": "10 H"
+  },
+  {
+   "g": "LEGACY",
+   "p": "NAVI",
+   "carte": "10 H"
+  },
+  {
+   "g": "FURIA",
+   "p": "NIP",
+   "carte": "12 H 30"
+  },
+  {
+   "g": "AURORA",
+   "p": "THE ONE",
+   "carte": "12 H 30"
+  },
+  {
+   "g": "FALCONS",
+   "p": "100 THIEVES",
+   "carte": "5 H"
+  },
+  {
+   "g": "BETBOOM",
+   "p": "NEMIGA",
+   "carte": "5 H"
+  },
+  {
+   "g": "SPIRIT",
+   "p": "ASTRALIS",
+   "carte": "7 H 30"
+  },
+  {
+   "g": "MOUZ",
+   "p": "FUT",
+   "carte": "7 H 30"
+  }
+ ],
+ "note": "Heure de Paris. 3 victoires = playoffs, 3 défaites = dehors.",
+ "format": "post",
+ "cta": "Tous les scores en direct sur Strikzy"
+}
