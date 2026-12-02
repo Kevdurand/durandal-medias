@@ -1,0 +1,68 @@
+{
+ "sur": "CS2 · MAJOR DE SINGAPOUR · STAGE 3",
+ "titre": [
+  "VITALITY",
+  "TOMBE D'ENTRÉE"
+ ],
+ "sous": "G2 gagne 2-1, Inferno décisive à 13-11.",
+ "resultats": [
+  {
+   "g": "G2",
+   "p": "VITALITY",
+   "sg": 2,
+   "sp": 1,
+   "carte": "BO3"
+  },
+  {
+   "g": "NAVI",
+   "p": "LEGACY",
+   "sg": 2,
+   "sp": 0,
+   "carte": "BO3"
+  },
+  {
+   "g": "FUT",
+   "p": "MOUZ",
+   "sg": 2,
+   "sp": 0,
+   "carte": "BO3"
+  },
+  {
+   "g": "SPIRIT",
+   "p": "ASTRALIS",
+   "sg": 2,
+   "sp": 0,
+   "carte": "BO3"
+  },
+  {
+   "g": "FALCONS",
+   "p": "100 THIEVES",
+   "sg": 2,
+   "sp": 1,
+   "carte": "BO3"
+  },
+  {
+   "g": "NEMIGA",
+   "p": "BB TEAM",
+   "sg": 2,
+   "sp": 1,
+   "carte": "BO3"
+  },
+  {
+   "g": "FURIA",
+   "p": "NIP",
+   "sg": null,
+   "sp": null,
+   "carte": "EN COURS"
+  },
+  {
+   "g": "AURORA",
+   "p": "THE ONE",
+   "sg": null,
+   "sp": null,
+   "carte": "EN COURS"
+  }
+ ],
+ "note": "Vitality à 0-1 : il faut 3 défaites pour sortir.<br><b>Jeudi, 2e tour : les vainqueurs entre eux, les battus entre eux.</b>",
+ "format": "post"
+}
