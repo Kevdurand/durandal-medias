@@ -28,8 +28,22 @@
    "carte": "BO3"
   },
   {
+   "g": "FURIA",
+   "p": "NIP",
+   "sg": 2,
+   "sp": 0,
+   "carte": "BO3"
+  },
+  {
    "g": "SPIRIT",
    "p": "ASTRALIS",
+   "sg": 2,
+   "sp": 0,
+   "carte": "BO3"
+  },
+  {
+   "g": "THE ONE",
+   "p": "AURORA",
    "sg": 2,
    "sp": 0,
    "carte": "BO3"
@@ -47,22 +61,8 @@
    "sg": 2,
    "sp": 1,
    "carte": "BO3"
-  },
-  {
-   "g": "FURIA",
-   "p": "NIP",
-   "sg": null,
-   "sp": null,
-   "carte": "EN COURS"
-  },
-  {
-   "g": "AURORA",
-   "p": "THE ONE",
-   "sg": null,
-   "sp": null,
-   "carte": "EN COURS"
   }
  ],
  "note": "Vitality à 0-1 : il faut 3 défaites pour sortir.<br><b>Jeudi, 2e tour : les vainqueurs entre eux, les battus entre eux.</b>",
- "format": "post"
+ "format": "story"
 }
