@@ -1,0 +1,54 @@
+{
+ "sur": "CS2 · MAJOR DE SINGAPOUR · STAGE 3",
+ "titre": [
+  "VITALITY–ASTRALIS",
+  "À 10 H"
+ ],
+ "sous": "Battus tous les deux hier : le perdant tombe à 0-2.",
+ "resultats": [
+  {
+   "g": "VITALITY",
+   "p": "ASTRALIS",
+   "carte": "10 H"
+  },
+  {
+   "g": "FALCONS",
+   "p": "THE ONE",
+   "carte": "10 H"
+  },
+  {
+   "g": "FURIA",
+   "p": "NAVI",
+   "carte": "12 H 30"
+  },
+  {
+   "g": "AURORA",
+   "p": "NIP",
+   "carte": "12 H 30"
+  },
+  {
+   "g": "SPIRIT",
+   "p": "NEMIGA",
+   "carte": "5 H"
+  },
+  {
+   "g": "MOUZ",
+   "p": "100 THIEVES",
+   "carte": "5 H"
+  },
+  {
+   "g": "FUT",
+   "p": "G2",
+   "carte": "7 H 30"
+  },
+  {
+   "g": "BB TEAM",
+   "p": "LEGACY",
+   "carte": "7 H 30"
+  }
+ ],
+ "note": "Heure de Paris. À 12 h 30, FURIA–NAVI entre équipes à 1-0.<br><b>3 victoires = playoffs, 3 défaites = dehors.</b>",
+ "cta": "Tous les scores en direct sur Strikzy",
+ "format": "story",
+ "padTop": 300
+}
